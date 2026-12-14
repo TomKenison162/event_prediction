@@ -1,0 +1,91 @@
+{
+ "state_dept_changes": [
+  {
+   "country": "Oman",
+   "level": 3,
+   "updated": "Fri, 11 Dec 2026",
+   "title": "Oman - Level 3: Reconsider Travel"
+  }
+ ],
+ "military_air": {
+  "middle_east": {
+   "total_airborne": 204,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "eastern_europe": {
+   "total_airborne": 51,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "taiwan_strait": {
+   "total_airborne": 147,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "korea": {
+   "total_airborne": 105,
+   "us_military": 1,
+   "us_military_callsigns": [
+    "CARD68"
+   ]
+  },
+  "caribbean_venezuela": {
+   "total_airborne": 31,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "red_sea_horn": {
+   "total_airborne": 1,
+   "us_military": 0,
+   "us_military_callsigns": []
+  }
+ },
+ "military_air_7d_mean": {},
+ "fcdo_recent": [
+  {
+   "country": "indonesia",
+   "ts": "2026-12-07 04:18:04+00:00",
+   "note": "Removal of update on protests and travel disruption in the Papua region (Warnings and insurance)",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "lebanon",
+   "ts": "2026-12-08 15:06:59+00:00",
+   "note": "New information about demonstrations in Lebanon impacting access to Beirut-Rafic Hariri International Airport ('Warnings and insurance' page)",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "georgia",
+   "ts": "2026-12-12 17:18:00+00:00",
+   "note": "Information added that the Georgian Parliament adopted a law banning surrogacy for foreign couples on 10 December (\u2018Safety and security\u2019 page)",
+   "flags": [
+    "unrest"
+   ]
+  }
+ ],
+ "threat_spikes": [
+  {
+   "country": "Indonesia",
+   "kind": "threat_force",
+   "articles_per_day_3d": 79,
+   "x_baseline": 29.1
+  },
+  {
+   "country": "United States",
+   "kind": "ultimatum",
+   "articles_per_day_3d": 338,
+   "x_baseline": 3.6
+  },
+  {
+   "country": "Iran",
+   "kind": "threat_attack",
+   "articles_per_day_3d": 188,
+   "x_baseline": 3.2
+  }
+ ]
+}

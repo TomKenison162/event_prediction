@@ -1,0 +1,20 @@
+{
+  "issue_day": "2026-12-13",
+  "issued_at_utc": "2026-12-14T00:09:21+00:00",
+  "data_cutoff": "2026-12-12",
+  "predictions": [
+    {
+      "candidate_id": 1,
+      "countries": [
+        "Russia"
+      ],
+      "event": "Ukraine capture more territory than it loses to Russia in December 2026",
+      "predicted_date": "2026-12-20",
+      "type": "market",
+      "model_p": 0.7752,
+      "expected_score": 3.73,
+      "rationale": "template (LLM unavailable)",
+      "issued_at_utc": "2026-12-14T00:09:21+00:00"
+    }
+  ]
+}
