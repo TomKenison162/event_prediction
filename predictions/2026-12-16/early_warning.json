@@ -1,0 +1,110 @@
+{
+ "state_dept_changes": [
+  {
+   "country": "Oman",
+   "level": 3,
+   "updated": "Fri, 11 Dec 2026",
+   "title": "Oman - Level 3: Reconsider Travel"
+  }
+ ],
+ "military_air": {
+  "middle_east": {
+   "total_airborne": 195,
+   "us_military": 1,
+   "us_military_callsigns": []
+  },
+  "eastern_europe": {
+   "total_airborne": 63,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "taiwan_strait": {
+   "total_airborne": 137,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "korea": {
+   "total_airborne": 92,
+   "us_military": 1,
+   "us_military_callsigns": [
+    "CATS16"
+   ]
+  },
+  "caribbean_venezuela": {
+   "total_airborne": 41,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "red_sea_horn": {
+   "total_airborne": 0,
+   "us_military": 0,
+   "us_military_callsigns": []
+  }
+ },
+ "military_air_7d_mean": {
+  "middle_east": 0.0,
+  "eastern_europe": 0.0,
+  "taiwan_strait": 0.0,
+  "korea": 1.0,
+  "caribbean_venezuela": 0.0,
+  "red_sea_horn": 0.0
+ },
+ "fcdo_recent": [
+  {
+   "country": "georgia",
+   "ts": "2026-12-12 17:18:00+00:00",
+   "note": "Information added that the Georgian Parliament adopted a law banning surrogacy for foreign couples on 10 December (\u2018Safety and security\u2019 page)",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "chad",
+   "ts": "2026-12-14 16:38:42+00:00",
+   "note": "FCDO now advises against all travel to within 80km of Chad\u2019s northern border with Libya. FCDO now advises against all but essential travel to Borkou, Ennedi Ouest and Ennedi Est Provinces (\u2018Warnings and insurance\u2019 page).",
+   "flags": [
+    "travel_upgrade"
+   ]
+  },
+  {
+   "country": "saudi-arabia",
+   "ts": "2026-12-15 12:36:19+00:00",
+   "note": "Updated information about regional tensions (\u2018Warnings and insurance\u2019 page)",
+   "flags": [
+    "tensions"
+   ]
+  },
+  {
+   "country": "ecuador",
+   "ts": "2026-12-15 13:29:16+00:00",
+   "note": "Updated information following the Ecuadorean government's declaration of a 90-day nationwide state of emergency due to the effects of El Ni\u00f1o, particularly in coastal provinces ('Warnings and insurance' and 'Safety and s",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "lebanon",
+   "ts": "2026-12-15 15:54:55+00:00",
+   "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra\u2019a, Zekak al Blat, Jnah, Bir Hassan and area",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "ecuador",
+   "ts": "2026-12-16 16:47:27+00:00",
+   "note": "Updated information about the state of emergency ('Warnings and insurance' page).",
+   "flags": [
+    "unrest"
+   ]
+  }
+ ],
+ "threat_spikes": [
+  {
+   "country": "Cuba",
+   "kind": "threat_force",
+   "articles_per_day_3d": 100,
+   "x_baseline": 6.8
+  }
+ ]
+}
