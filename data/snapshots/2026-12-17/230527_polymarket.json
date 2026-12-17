@@ -1,0 +1,4032 @@
+[
+ {
+  "event": "Trump out as President before 2027?",
+  "question": "Trump out as President before 2027?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": -0.003,
+  "vol_24h": 310294.261286,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Venezuela leader end of 2026?",
+  "question": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+  "outcomes": {
+   "Yes": "0.1525",
+   "No": "0.8475"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0025,
+  "chg_1w": 0.116,
+  "vol_24h": 72552.861528,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Venezuela leader end of 2026?",
+  "question": "Will Nicol\u00e1s Maduro be the leader of Venezuela end of 2026?",
+  "outcomes": {
+   "Yes": "0.8415",
+   "No": "0.1585"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": -0.121,
+  "vol_24h": 91938.132754,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Venezuela leader end of 2026?",
+  "question": "Will there be no head of state of Venezuela end of 2026?",
+  "outcomes": {
+   "Yes": "0.0065",
+   "No": "0.9935"
+  },
+  "end": "2026-12-31T00:00:00Z",
+  "chg_1d": 0.002,
+  "chg_1w": 0.004,
+  "vol_24h": 31336.783799,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US announces end of Iranian blockade by...?",
+  "question": "US announces end of Iranian blockade by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0355",
+   "No": "0.9645"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0015,
+  "chg_1w": -0.0145,
+  "vol_24h": 44808.501107,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US announces end of Iranian blockade by...?",
+  "question": "US announces end of Iranian blockade by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.335",
+   "No": "0.665"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.01,
+  "vol_24h": 4718.824304,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US announces end of Iranian blockade by...?",
+  "question": "US announces end of Iranian blockade by January 31, 2027?",
+  "outcomes": {
+   "Yes": "0.125",
+   "No": "0.875"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": 0.01,
+  "chg_1w": -0.02,
+  "vol_24h": 114960.821626,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US announces end of Iranian blockade by...?",
+  "question": "US announces end of Iranian blockade by February 28, 2027?",
+  "outcomes": {
+   "Yes": "0.215",
+   "No": "0.785"
+  },
+  "end": "2027-03-01T04:59:00Z",
+  "chg_1d": -0.03,
+  "chg_1w": null,
+  "vol_24h": 28210.772625,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US announces end of Iranian blockade by...?",
+  "question": "US announces end of Iranian blockade by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.465",
+   "No": "0.535"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.035,
+  "chg_1w": null,
+  "vol_24h": 10567.668471,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Xi Jinping out before 2027?",
+  "question": "Xi Jinping out before 2027?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.001,
+  "vol_24h": 192233.866554,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Crude Oil all time high by...?",
+  "question": "Will Crude Oil reach a new all-time high by December 31?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": -0.001,
+  "vol_24h": 6374.044021,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Crude Oil all time high by...?",
+  "question": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.055",
+   "No": "0.945"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.04,
+  "vol_24h": 138854.313334,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Crude Oil all time high by...?",
+  "question": "Will Crude Oil reach a new all-time high by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.135",
+   "No": "0.865"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.03,
+  "chg_1w": -0.06,
+  "vol_24h": 18579.152931,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Crude Oil all time high by...?",
+  "question": "Will Crude Oil reach a new all-time high by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.21",
+   "No": "0.79"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.005,
+  "chg_1w": -0.055,
+  "vol_24h": 8281.111299,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Crude Oil all time high by...?",
+  "question": "Will Crude Oil reach a new all-time high by September 30, 2027?",
+  "outcomes": {
+   "Yes": "0.205",
+   "No": "0.795"
+  },
+  "end": "2027-10-01T03:59:00Z",
+  "chg_1d": 0.06,
+  "chg_1w": -0.05,
+  "vol_24h": 10049.260619,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 31?",
+  "outcomes": {
+   "Yes": "0.915",
+   "No": "0.085"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.02,
+  "chg_1w": 0.02,
+  "vol_24h": 56855.859185,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 18?",
+  "outcomes": {
+   "Yes": "0.9925",
+   "No": "0.0075"
+  },
+  "end": "2026-12-19T04:59:00Z",
+  "chg_1d": 0.008,
+  "chg_1w": 0.031,
+  "vol_24h": 33264.352246,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 25?",
+  "outcomes": {
+   "Yes": "0.9515",
+   "No": "0.0485"
+  },
+  "end": "2026-12-26T04:59:00Z",
+  "chg_1d": 0.0065,
+  "chg_1w": 0.0365,
+  "vol_24h": 15861.132174,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 28?",
+  "outcomes": {
+   "Yes": "0.935",
+   "No": "0.065"
+  },
+  "end": "2026-12-29T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.04,
+  "vol_24h": 6177.999894,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 21?",
+  "outcomes": {
+   "Yes": "0.974",
+   "No": "0.026"
+  },
+  "end": "2026-12-22T04:59:00Z",
+  "chg_1d": 0.0075,
+  "chg_1w": 0.044,
+  "vol_24h": 9803.438476,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 23?",
+  "outcomes": {
+   "Yes": "0.9595",
+   "No": "0.0405"
+  },
+  "end": "2026-12-24T04:59:00Z",
+  "chg_1d": 0.0045,
+  "chg_1w": null,
+  "vol_24h": 4197.354725,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 20?",
+  "outcomes": {
+   "Yes": "0.982",
+   "No": "0.018"
+  },
+  "end": "2026-12-21T04:59:00Z",
+  "chg_1d": 0.0105,
+  "chg_1w": null,
+  "vol_24h": 9739.722966,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through December 19?",
+  "outcomes": {
+   "Yes": "0.9855",
+   "No": "0.0145"
+  },
+  "end": "2026-12-20T04:59:00Z",
+  "chg_1d": 0.007,
+  "chg_1w": null,
+  "vol_24h": 16176.58807,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the U.S. invade Iran before 2027?",
+  "question": "Will the U.S. invade Iran before 2027?",
+  "outcomes": {
+   "Yes": "0.0145",
+   "No": "0.9855"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.003,
+  "chg_1w": -0.012,
+  "vol_24h": 153695.527382,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through December 15, 2026?",
+  "outcomes": {
+   "Yes": "0.9885",
+   "No": "0.0115"
+  },
+  "end": "2026-12-16T04:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": 0.2535,
+  "vol_24h": 23772.523339,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.61",
+   "No": "0.39"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.105,
+  "chg_1w": 0.175,
+  "vol_24h": 13727.84395,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through January 31, 2027?",
+  "outcomes": {
+   "Yes": "0.32",
+   "No": "0.68"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": 0.045,
+  "chg_1w": 0.05,
+  "vol_24h": 3125.528213,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through January 15, 2027?",
+  "outcomes": {
+   "Yes": "0.405",
+   "No": "0.595"
+  },
+  "end": "2027-01-16T04:59:00Z",
+  "chg_1d": 0.05,
+  "chg_1w": 0.12,
+  "vol_24h": 3637.058887,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through December 22, 2026?",
+  "outcomes": {
+   "Yes": "0.825",
+   "No": "0.175"
+  },
+  "end": "2026-12-23T04:59:00Z",
+  "chg_1d": 0.095,
+  "chg_1w": 0.235,
+  "vol_24h": 35736.138472,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through January 8, 2027?",
+  "outcomes": {
+   "Yes": "0.47",
+   "No": "0.53"
+  },
+  "end": "2027-01-09T04:59:00Z",
+  "chg_1d": 0.07,
+  "chg_1w": null,
+  "vol_24h": 16603.660469,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+  "outcomes": {
+   "Yes": "0.755",
+   "No": "0.245"
+  },
+  "end": "2026-12-26T04:59:00Z",
+  "chg_1d": 0.1,
+  "chg_1w": null,
+  "vol_24h": 10601.042709,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran effective ceasefire continues through...?",
+  "question": "US x Iran effective ceasefire continues through December 18, 2026?",
+  "outcomes": {
+   "Yes": "0.94",
+   "No": "0.06"
+  },
+  "end": "2026-12-19T04:59:00Z",
+  "chg_1d": 0.085,
+  "chg_1w": null,
+  "vol_24h": 37443.670963,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the Iranian regime fall before 2027?",
+  "question": "Will the Iranian regime fall before 2027?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.002,
+  "chg_1w": -0.007,
+  "vol_24h": 115361.488388,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Putin out as President of Russia by...?",
+  "question": "Putin out as President of Russia by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0065",
+   "No": "0.9935"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0025,
+  "chg_1w": 0.004,
+  "vol_24h": 18726.381756,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Putin out as President of Russia by...?",
+  "question": "Putin out as President of Russia by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.075",
+   "No": "0.925"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.01,
+  "vol_24h": 4955.053757,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Putin out as President of Russia by...?",
+  "question": "Putin out as President of Russia by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.0375",
+   "No": "0.9625"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": -0.0075,
+  "vol_24h": 60970.976167,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Russia announce a new forced mobilization by...?",
+  "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.099",
+   "No": "0.901"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0825,
+  "chg_1w": 0.0785,
+  "vol_24h": 77900.302455,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Pete Hegseth out as Secretary of Defense by...",
+  "question": "Pete Hegseth out as Secretary of Defense by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.485",
+   "No": "0.515"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.005,
+  "chg_1w": -0.02,
+  "vol_24h": 2575.768483,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Pete Hegseth out as Secretary of Defense by...",
+  "question": "Pete Hegseth out as Secretary of Defense by December 31?",
+  "outcomes": {
+   "Yes": "0.0375",
+   "No": "0.9625"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": -0.0275,
+  "vol_24h": 62312.995793,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Cuban regime falls by...?",
+  "question": "Cuban regime falls by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.215",
+   "No": "0.785"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.01,
+  "chg_1w": 0.08,
+  "vol_24h": 17716.582296,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Cuban regime falls by...?",
+  "question": "Cuban regime falls by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.305",
+   "No": "0.695"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.025,
+  "chg_1w": 0.09,
+  "vol_24h": 23734.707939,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Cuban regime falls by...?",
+  "question": "Cuban regime falls by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0255",
+   "No": "0.9745"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0015,
+  "chg_1w": null,
+  "vol_24h": 18856.332717,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Marco Rubio out as Secretary of State by...?",
+  "question": "Marco Rubio out as Secretary of State by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0165",
+   "No": "0.9835"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": -0.012,
+  "vol_24h": 17584.95079,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Marco Rubio out as Secretary of State by...?",
+  "question": "Marco Rubio out as Secretary of State by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.345",
+   "No": "0.655"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": 0.02,
+  "chg_1w": 0.18,
+  "vol_24h": 8376.142855,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Marco Rubio out as Secretary of State by...?",
+  "question": "Marco Rubio out as Secretary of State by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.615",
+   "No": "0.385"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.005,
+  "chg_1w": null,
+  "vol_24h": 25562.63675,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Marco Rubio out as Secretary of State by...?",
+  "question": "Marco Rubio out as Secretary of State by January 31, 2027?",
+  "outcomes": {
+   "Yes": "0.085",
+   "No": "0.915"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": 0.005,
+  "chg_1w": null,
+  "vol_24h": 4963.251112,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Miguel D\u00edaz-Canel out as leader of Cuba by...?",
+  "question": "Miguel D\u00edaz-Canel out as leader of Cuba by December 31?",
+  "outcomes": {
+   "Yes": "0.0435",
+   "No": "0.9565"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0355,
+  "chg_1w": 0.0245,
+  "vol_24h": 57251.507004,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the Iranian regime fall before 2028?",
+  "question": "Will the Iranian regime fall before 2028?",
+  "outcomes": {
+   "Yes": "0.195",
+   "No": "0.805"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.01,
+  "chg_1w": 0.02,
+  "vol_24h": 53800.983416,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Russia x Ukraine Ceasefire by...?",
+  "question": "Russia x Ukraine ceasefire by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0345",
+   "No": "0.9655"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.006,
+  "chg_1w": 0.0225,
+  "vol_24h": 39689.230108,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Iran full airspace closure by...?",
+  "question": "Iran full airspace closure by December 31?",
+  "outcomes": {
+   "Yes": "0.053",
+   "No": "0.947"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0115,
+  "chg_1w": -0.012,
+  "vol_24h": 32737.591487,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Where will Zelenskyy and Putin meet next before 2027?",
+  "question": "Will Zelenskyy and Putin meet next in US before 2027?",
+  "outcomes": {
+   "Yes": "0.004",
+   "No": "0.996"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": 0.0005,
+  "vol_24h": 18608.535,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Where will Zelenskyy and Putin meet next before 2027?",
+  "question": "Will Zelenskyy and Putin not meet before 2027?",
+  "outcomes": {
+   "Yes": "0.9955",
+   "No": "0.0045"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.002,
+  "chg_1w": 0.0035,
+  "vol_24h": 11223.922858,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the U.S. invade Cuba in 2026?",
+  "question": "Will the U.S. invade Cuba in 2026?",
+  "outcomes": {
+   "Yes": "0.0355",
+   "No": "0.9645"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0005,
+  "chg_1w": 0.0175,
+  "vol_24h": 32988.526188,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Houthis capture Taiz by...? (castle)",
+  "question": "Houthis capture Taiz city by December 31?",
+  "outcomes": {
+   "Yes": "0.115",
+   "No": "0.885"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.02,
+  "chg_1w": -0.08,
+  "vol_24h": 28071.001377,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Houthis capture Taiz by...? (castle)",
+  "question": "Houthis capture Taiz city by January 31, 2027?",
+  "outcomes": {
+   "Yes": "0.395",
+   "No": "0.605"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": 0.14,
+  "chg_1w": 0.115,
+  "vol_24h": 2714.190517,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Who will Trump meet with by December 31?",
+  "question": "Will Trump meet with Gadi Eisenkot by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.9795",
+   "No": "0.0205"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.014,
+  "chg_1w": 0.3545,
+  "vol_24h": 2093.658808,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Iran leadership change by...?",
+  "question": "Iran leadership change by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.225",
+   "No": "0.775"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.01,
+  "chg_1w": 0.02,
+  "vol_24h": 2083.598093,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Iran leadership change by...?",
+  "question": "Iran leadership change by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0165",
+   "No": "0.9835"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.004,
+  "chg_1w": -0.0135,
+  "vol_24h": 20924.364241,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next General Secretary of the Chinese Communist Party?",
+  "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+  "outcomes": {
+   "Yes": "0.862",
+   "No": "0.138"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.004,
+  "chg_1w": -0.004,
+  "vol_24h": 7587.76743,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next General Secretary of the Chinese Communist Party?",
+  "question": "Will Cai Qi be the next General Secretary of the Chinese Communist Party?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.0005,
+  "vol_24h": 4713.154,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next General Secretary of the Chinese Communist Party?",
+  "question": "Will no one be elected General Secretary of the Chinese Communist Party by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.006",
+   "No": "0.994"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.0005,
+  "chg_1w": 0.0015,
+  "vol_24h": 6464.479181,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will China invade Taiwan by end of 2026?",
+  "question": "Will China invade Taiwan by end of 2026?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0005,
+  "chg_1w": -0.002,
+  "vol_24h": 21510.656809,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through January 31, 2027?",
+  "outcomes": {
+   "Yes": "0.795",
+   "No": "0.205"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": -0.005,
+  "chg_1w": -0.015,
+  "vol_24h": 11155.771689,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.5",
+   "No": "0.5"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.02,
+  "chg_1w": -0.045,
+  "vol_24h": 2830.029661,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel x Iran ceasefire continues through...?",
+  "question": "Israel x Iran ceasefire continues through February 28, 2027?",
+  "outcomes": {
+   "Yes": "0.715",
+   "No": "0.285"
+  },
+  "end": "2027-03-01T04:59:00Z",
+  "chg_1d": -0.005,
+  "chg_1w": -0.045,
+  "vol_24h": 2758.91682,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "China blockades Taiwan by...?",
+  "question": "Will China blockade Taiwan by December 31, 2026??",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.003,
+  "vol_24h": 4070.19775,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "China blockades Taiwan by...?",
+  "question": "Will China blockade Taiwan by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.095",
+   "No": "0.905"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 14964.476587,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Strait of Hormuz traffic returns to normal by December 31?",
+  "question": "Strait of Hormuz traffic returns to normal by December 31?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.003,
+  "vol_24h": 18388.92,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Russia x Ukraine prisoner exchange by...?",
+  "question": "Russia x Ukraine prisoner exchange by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.805",
+   "No": "0.195"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.295,
+  "chg_1w": null,
+  "vol_24h": 9043.408939,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Russia x Ukraine prisoner exchange by...?",
+  "question": "Russia x Ukraine prisoner exchange by January 31, 2027?",
+  "outcomes": {
+   "Yes": "0.91",
+   "No": "0.09"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": 0.445,
+  "chg_1w": null,
+  "vol_24h": 5640.417332,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US-Iran Final Nuclear Deal by\u2026?",
+  "question": "US-Iran Final Nuclear Deal by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0115",
+   "No": "0.9885"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0045,
+  "chg_1w": 0.0015,
+  "vol_24h": 14248.286398,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Russia invade another country by...?",
+  "question": "Will Russia invade another country by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.145",
+   "No": "0.855"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.01,
+  "chg_1w": -0.01,
+  "vol_24h": 3539.758125,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Russia invade another country by...?",
+  "question": "Will Russia invade another country in 2026?",
+  "outcomes": {
+   "Yes": "0.01",
+   "No": "0.99"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.004,
+  "chg_1w": -0.0005,
+  "vol_24h": 10099.551957,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Zelenskyy out as Ukraine president by end of 2026?",
+  "question": "Zelenskyy out as Ukraine president by end of 2026?",
+  "outcomes": {
+   "Yes": "0.0075",
+   "No": "0.9925"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.007,
+  "chg_1w": 0.001,
+  "vol_24h": 13045.538558,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the Iranian regime fall by March 31, 2027?",
+  "question": "Will the Iranian regime fall by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.0445",
+   "No": "0.9555"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0205,
+  "vol_24h": 12453.455825,
+  "tag": "geopolitics"
+ },
+ {
+  "event": " Iran agrees to end enrichment of uranium by December 31?",
+  "question": " Iran agrees to end enrichment of uranium by December 31?",
+  "outcomes": {
+   "Yes": "0.0025",
+   "No": "0.9975"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.002,
+  "chg_1w": -0.0045,
+  "vol_24h": 12050.923334,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Pete Hegseth visits Cuba by...?",
+  "question": "Will Pete Hegseth visit Cuba by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.11",
+   "No": "0.89"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.025,
+  "chg_1w": null,
+  "vol_24h": 7228.236992,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Pete Hegseth visits Cuba by...?",
+  "question": "Will Pete Hegseth visit Cuba by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.175",
+   "No": "0.825"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.045,
+  "chg_1w": null,
+  "vol_24h": 2864.714394,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Ukraine signs peace deal with Russia by...?",
+  "question": "Ukraine signs peace deal with Russia by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0095",
+   "No": "0.9905"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0115,
+  "vol_24h": 9277.5405,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "U.S. anti-cartel operation on foreign soil by...?",
+  "question": "U.S. anti-cartel operation outside of the U.S. by December 15, 2026?",
+  "outcomes": {
+   "Yes": "0.9995",
+   "No": "0.0005"
+  },
+  "end": "2026-12-16T04:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": 0.7495,
+  "vol_24h": 10544.36,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Saudi-Houthi ceasefire agreement announced by...?",
+  "question": "Saudi-Houthi ceasefire agreement announced by December 31?",
+  "outcomes": {
+   "Yes": "0.017",
+   "No": "0.983"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0365,
+  "chg_1w": -0.038,
+  "vol_24h": 10475.09381,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Iran leader end of 2026?",
+  "question": "Will there be no Head of State in Iran end of 2026?",
+  "outcomes": {
+   "Yes": "0.0105",
+   "No": "0.9895"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.003,
+  "vol_24h": 2500.53,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Iran leader end of 2026?",
+  "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
+  "outcomes": {
+   "Yes": "0.9815",
+   "No": "0.0185"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0075,
+  "chg_1w": 0.0125,
+  "vol_24h": 6697.513082,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Reza Pahlavi lead Iran in 2026?",
+  "question": "Will Reza Pahlavi lead Iran in 2026?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.003,
+  "vol_24h": 10192.87,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Kharg Island no longer under Iranian control by...?",
+  "question": "Kharg Island no longer under Iranian control by December 31?",
+  "outcomes": {
+   "Yes": "0.0085",
+   "No": "0.9915"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.002,
+  "chg_1w": -0.001,
+  "vol_24h": 10156.213302,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Ex-Cuba leader Raul Castro in US custody by...?",
+  "question": "Ex-Cuba leader Raul Castro in US custody by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.091",
+   "No": "0.909"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": 0.0215,
+  "chg_1w": null,
+  "vol_24h": 4460.632521,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Ex-Cuba leader Raul Castro in US custody by...?",
+  "question": "Ex-Cuba leader Raul Castro in US custody by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.151",
+   "No": "0.849"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.081,
+  "chg_1w": null,
+  "vol_24h": 3174.4359,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next Member of China\u2019s Politburo Standing Committee (PBSC)?",
+  "question": "Will Li Ganjie be the next member of China\u2019s Politburo Standing Committee?",
+  "outcomes": {
+   "Yes": "0.01",
+   "No": "0.99"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.009,
+  "chg_1w": 0.0065,
+  "vol_24h": 2194.63,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "NATO x Russia military clash by...?",
+  "question": "NATO x Russia military clash by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0315",
+   "No": "0.9685"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.031,
+  "chg_1w": -0.0115,
+  "vol_24h": 9300.155793,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the U.S. invade Greenland in 2026?",
+  "question": "Will the U.S. invade Greenland in 2026?",
+  "outcomes": {
+   "Yes": "0.0025",
+   "No": "0.9975"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": -0.003,
+  "vol_24h": 8745.769439,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next US-Iran senior diplomatic meeting by...?",
+  "question": "Next US-Iran senior diplomatic meeting by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0405",
+   "No": "0.9595"
+  },
+  "end": "2026-12-31T23:59:00Z",
+  "chg_1d": -0.002,
+  "chg_1w": -0.0245,
+  "vol_24h": 3941.566191,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Which country will join Abraham Accords before 2028?",
+  "question": "Will Kuwait join the Abraham Accords before 2028?",
+  "outcomes": {
+   "Yes": "0.16",
+   "No": "0.84"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.015,
+  "chg_1w": 0.025,
+  "vol_24h": 2350.212897,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Which country will join Abraham Accords before 2028?",
+  "question": "Will Egypt join the Abraham Accords before 2028?",
+  "outcomes": {
+   "Yes": "0.105",
+   "No": "0.895"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.025,
+  "vol_24h": 2601.83925,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next Secretary-General of the United Nations",
+  "question": "Will Lana Nusseibeh be the next Secretary-General of the United Nations?",
+  "outcomes": {
+   "Yes": "0.34",
+   "No": "0.66"
+  },
+  "end": "2026-12-31T00:00:00Z",
+  "chg_1d": 0.015,
+  "chg_1w": -0.205,
+  "vol_24h": 4127.240129,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next Secretary-General of the United Nations",
+  "question": "Will Viktor Orb\u00e1n be the next Secretary-General of the United Nations?",
+  "outcomes": {
+   "Yes": "0.0355",
+   "No": "0.9645"
+  },
+  "end": "2026-12-31T00:00:00Z",
+  "chg_1d": 0.0065,
+  "chg_1w": -0.0145,
+  "vol_24h": 2086.622246,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Mohammed bin Salman out as leader of Saudi Arabia by...?",
+  "question": "Will Mohammed bin Salman cease to be the de facto leader of Saudi Arabia by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.011",
+   "No": "0.989"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0025,
+  "chg_1w": 0.0005,
+  "vol_24h": 7735.927,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Russia invade a NATO country by...?",
+  "question": "Will Russia invade a NATO country by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.01",
+   "No": "0.99"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0045,
+  "chg_1w": -0.0005,
+  "vol_24h": 7554.58514,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Kim Jong Un visits China by...?",
+  "question": "Kim Jong Un visits China by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0355",
+   "No": "0.9645"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0185,
+  "chg_1w": 0.008,
+  "vol_24h": 7444.47,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US military action against Cuba by...?",
+  "question": "US strike on Cuba by December 31?",
+  "outcomes": {
+   "Yes": "0.0685",
+   "No": "0.9315"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.003,
+  "chg_1w": 0.0405,
+  "vol_24h": 7251.977897,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Bab el-Mandeb Strait effectively closed by...?",
+  "question": "Bab el-Mandeb Strait effectively closed by December 31?",
+  "outcomes": {
+   "Yes": "0.022",
+   "No": "0.978"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.015,
+  "chg_1w": -0.002,
+  "vol_24h": 7227.62,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Military action against Crimean Bridge by...?",
+  "question": "Military action against Crimean Bridge by December 31?",
+  "outcomes": {
+   "Yes": "0.38",
+   "No": "0.62"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.235,
+  "chg_1w": 0.145,
+  "vol_24h": 5660.200882,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Zelenskyy out as Ukraine president by June 30, 2027?",
+  "question": "Zelenskyy out as Ukraine president by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.125",
+   "No": "0.875"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.025,
+  "chg_1w": -0.01,
+  "vol_24h": 6658.461212,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US imports Russian diesel by...?",
+  "question": "US imports Russian diesel by December 31?",
+  "outcomes": {
+   "Yes": "0.0135",
+   "No": "0.9865"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.003,
+  "chg_1w": -0.01,
+  "vol_24h": 2285.747717,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US imports Russian diesel by...?",
+  "question": "US imports Russian diesel by January 31?",
+  "outcomes": {
+   "Yes": "0.0265",
+   "No": "0.9735"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": 0.0105,
+  "chg_1w": 0.003,
+  "vol_24h": 4220.838415,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Trump, Putin, and Zelensky meet together before 2027?",
+  "question": "Trump, Putin, and Zelensky meet together before 2027?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0025,
+  "chg_1w": -0.0095,
+  "vol_24h": 6533.31,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Russia x Ukraine major prisoner exchange by...?",
+  "question": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.65",
+   "No": "0.35"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.22,
+  "chg_1w": null,
+  "vol_24h": 4281.538257,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will China invade Taiwan by December 31, 2027?",
+  "question": "Will China invade Taiwan by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.065",
+   "No": "0.935"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.01,
+  "vol_24h": 5678.687458,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "China x Philippines military clash before 2027?",
+  "question": "China x Philippines military clash before 2027?",
+  "outcomes": {
+   "Yes": "0.027",
+   "No": "0.973"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0055,
+  "chg_1w": -0.014,
+  "vol_24h": 5525.126665,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Miguel D\u00edaz-Canel out as President of Cuba by...?",
+  "question": "Miguel D\u00edaz-Canel out as President of Cuba by December 31?",
+  "outcomes": {
+   "Yes": "0.044",
+   "No": "0.956"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.029,
+  "chg_1w": 0.0055,
+  "vol_24h": 5523.050913,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Putin visits US by December 31, 2026?",
+  "question": "Putin visits US by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0065",
+   "No": "0.9935"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0025,
+  "chg_1w": -0.002,
+  "vol_24h": 5469.137832,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Who will be the next Politburo member purged?",
+  "question": "Will no Politburo member be purged by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.725",
+   "No": "0.275"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.065,
+  "chg_1w": null,
+  "vol_24h": 4301.251668,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Israel military action against Beirut by...?",
+  "question": "Israel military action against Greater Beirut by December 31?",
+  "outcomes": {
+   "Yes": "0.0435",
+   "No": "0.9565"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.1015,
+  "vol_24h": 5191.799511,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Modi out by December 31, 2026?",
+  "question": "Modi out by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0035,
+  "vol_24h": 5163.813,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Russia capture all of Kostyantynivka by...?",
+  "question": "Will Russia capture all of Kostyantynivka by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.26",
+   "No": "0.74"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.055,
+  "chg_1w": -0.12,
+  "vol_24h": 4386.890741,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Cuba leader Miguel Diaz-Canel in US custody by...?",
+  "question": "Cuba leader Miguel Diaz-Canel in US custody by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.315",
+   "No": "0.685"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": 0.165,
+  "chg_1w": null,
+  "vol_24h": 2115.688363,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Which countries will Donald Trump visit in 2026?",
+  "question": "Will Donald Trump visit North Korea in 2026?",
+  "outcomes": {
+   "Yes": "0.003",
+   "No": "0.997"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0045,
+  "vol_24h": 3895.3895,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Zelenskyy talk to Putin by...?",
+  "question": "Will Zelenskyy talk to Putin by December 31?",
+  "outcomes": {
+   "Yes": "0.0065",
+   "No": "0.9935"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.006,
+  "chg_1w": -0.0065,
+  "vol_24h": 4689.80025,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Russia x Ukraine any diplomatic meeting by...?",
+  "question": "Will Russia and Ukraine hold any diplomatic meeting by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.755",
+   "No": "0.245"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.08,
+  "chg_1w": null,
+  "vol_24h": 2729.173255,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Major airlines suspend Ben Gurion flights by...?",
+  "question": "Major airlines suspend Ben Gurion flights by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.019",
+   "No": "0.981"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.042,
+  "chg_1w": -0.106,
+  "vol_24h": 4380.734065,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Russia x Ukraine Peace Combo",
+  "question": "Russia x Ukraine Peace Combo",
+  "outcomes": {
+   "Yes": "0.007",
+   "No": "0.993"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0005,
+  "chg_1w": 0.0015,
+  "vol_24h": 4228.08,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Russia military action against EU country by...?",
+  "question": "Russia military action against an EU country by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.058",
+   "No": "0.942"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.004,
+  "chg_1w": -0.0045,
+  "vol_24h": 3676.150579,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Hamas agree to disarm by...?",
+  "question": "Will Hamas agree to disarm by December 31?",
+  "outcomes": {
+   "Yes": "0.1415",
+   "No": "0.8585"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.017,
+  "chg_1w": 0.1155,
+  "vol_24h": 3946.79251,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Who will visit Ukraine by December 31?",
+  "question": "Will Ant\u00f3nio Guterres visit Ukraine by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0095",
+   "No": "0.9905"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0305,
+  "vol_24h": 3879.2804,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "US x Cuba economic deal by...?",
+  "question": "US x Cuba economic deal by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.105",
+   "No": "0.895"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.02,
+  "chg_1w": 0.06,
+  "vol_24h": 2503.235136,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next Russia-Ukraine senior diplomatic meeting by...?",
+  "question": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.075",
+   "No": "0.925"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.005,
+  "chg_1w": -0.06,
+  "vol_24h": 2254.883971,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Belgium snap election called by December 31?",
+  "question": "Belgium snap election called by December 31?",
+  "outcomes": {
+   "Yes": "0.0645",
+   "No": "0.9355"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0695,
+  "chg_1w": -0.0255,
+  "vol_24h": 3675.164006,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Nobel Peace Prize Winner 2027",
+  "question": "Will Donald Trump win the Nobel Peace Prize in 2027?",
+  "outcomes": {
+   "Yes": "0.05",
+   "No": "0.95"
+  },
+  "end": "2028-04-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 3500,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the Iranian regime fall by June 30, 2027?",
+  "question": "Will the Iranian regime fall by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.085",
+   "No": "0.915"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.02,
+  "vol_24h": 3510.343479,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Where will the next Russia-Ukraine senior diplomatic meeting take place?",
+  "question": "Will the next Russia-Ukraine senior diplomatic meeting take place in the UAE by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.61",
+   "No": "0.39"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.005,
+  "chg_1w": -0.01,
+  "vol_24h": 2641.67495,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Ukraine recapture Crimean territory by...?",
+  "question": "Will Ukraine recapture Crimean territory by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.008",
+   "No": "0.992"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0015,
+  "chg_1w": -0.0015,
+  "vol_24h": 3312.895026,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will the U.S. invade a Latin American country in 2026?",
+  "question": "Will the U.S. invade a Latin American country in 2026?",
+  "outcomes": {
+   "Yes": "0.0395",
+   "No": "0.9605"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.003,
+  "chg_1w": 0.029,
+  "vol_24h": 3341.369265,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Will Ukraine agree to give up the rest of Donbas by...?",
+  "question": "Will Ukraine agree to give up the rest of Donbas by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.0475",
+   "No": "0.9525"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.009,
+  "chg_1w": -0.037,
+  "vol_24h": 2369.62,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Next Israel Police Commissioner?",
+  "question": "Will Dani Levi be the next Israel Police Commissioner?",
+  "outcomes": {
+   "Yes": "0.101",
+   "No": "0.899"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.114,
+  "chg_1w": null,
+  "vol_24h": 3075.388071,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Zhang Youxia sentenced to prison before 2027?",
+  "question": "Zhang Youxia sentenced to prison before 2027?",
+  "outcomes": {
+   "Yes": "0.0225",
+   "No": "0.9775"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0075,
+  "chg_1w": -0.007,
+  "vol_24h": 3036.15,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Iran-Oman Hormuz Management Agreement by...?",
+  "question": "Iran-Oman Hormuz Agreement by December 31?",
+  "outcomes": {
+   "Yes": "0.0375",
+   "No": "0.9625"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.003,
+  "chg_1w": -0.022,
+  "vol_24h": 2876.63,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "Lebanon declares state of emergency by...?",
+  "question": "Lebanon declares state of emergency by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.07",
+   "No": "0.93"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.035,
+  "chg_1w": -0.015,
+  "vol_24h": 2643.677144,
+  "tag": "geopolitics"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Marine Le Pen win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.4555",
+   "No": "0.5445"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": 0.0095,
+  "chg_1w": 0.075,
+  "vol_24h": 26505.151118,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Jordan Bardella win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.017",
+   "No": "0.983"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": -0.002,
+  "vol_24h": 82727.583458,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will \u00c9douard Philippe win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0165",
+   "No": "0.9835"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": -0.004,
+  "chg_1w": -0.0015,
+  "vol_24h": 4917.915623,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will David Lisnard win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.3455",
+   "No": "0.6545"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": 0.005,
+  "vol_24h": 29882.525276,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Xavier Bertrand win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 27780,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Gabriel Attal win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": 0.001,
+  "vol_24h": 19847.7,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Bruno Retailleau win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.001,
+  "vol_24h": 30005.91,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.021",
+   "No": "0.979"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": -0.0085,
+  "chg_1w": -0.0245,
+  "vol_24h": 59114.580767,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Rapha\u00ebl Glucksmann win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0355",
+   "No": "0.9645"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": 0.004,
+  "chg_1w": 0.019,
+  "vol_24h": 91338.062633,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.095",
+   "No": "0.905"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 35486.542969,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Dominique de Villepin win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0135",
+   "No": "0.9865"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": -0.001,
+  "vol_24h": 24064.738573,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Fran\u00e7ois Asselineau win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 85407.575,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Michel Barnier win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 2000,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Val\u00e9rie P\u00e9cresse win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 2000,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Fran\u00e7ois Bayrou win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 2000,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will \u00c9lisabeth Borne win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 2000,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Ya\u00ebl Braun-Pivet win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 32000,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Mathilde Panot win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 2000,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Sarah Knafo win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 4175.883,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will S\u00e9bastien Lecornu win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 11000,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Christine Lagarde win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0015,
+  "vol_24h": 33660.988,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Teddy Riner win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": null,
+  "vol_24h": 35563.268,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election Winner",
+  "question": "Will Emmanuel Macron win the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2027-04-19T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 23718.913,
+  "tag": "world"
+ },
+ {
+  "event": "Bank of Japan Decision in December?",
+  "question": "Bank of Japan decreases interest rates by 50+ bps after the December 2026 meeting?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2026-12-18T00:00:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 3598.81375,
+  "tag": "world"
+ },
+ {
+  "event": "Bank of Japan Decision in December?",
+  "question": "Bank of Japan decreases interest rates by 25 bps after the December 2026 meeting?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2026-12-18T00:00:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 46652.988514,
+  "tag": "world"
+ },
+ {
+  "event": "Bank of Japan Decision in December?",
+  "question": "No change in Bank of Japan\u2019s interest rates after the December 2026 meeting?",
+  "outcomes": {
+   "Yes": "0.003",
+   "No": "0.997"
+  },
+  "end": "2026-12-18T00:00:00Z",
+  "chg_1d": 0.0015,
+  "chg_1w": 0.002,
+  "vol_24h": 108655.184308,
+  "tag": "world"
+ },
+ {
+  "event": "Bank of Japan Decision in December?",
+  "question": "Bank of Japan increases interest rates by 25 bps after the December 2026 meeting?",
+  "outcomes": {
+   "Yes": "0.9955",
+   "No": "0.0045"
+  },
+  "end": "2026-12-18T00:00:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": null,
+  "vol_24h": 182751.341738,
+  "tag": "world"
+ },
+ {
+  "event": "Bank of Japan Decision in December?",
+  "question": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2026-12-18T00:00:00Z",
+  "chg_1d": 0.002,
+  "chg_1w": -0.001,
+  "vol_24h": 63865.427699,
+  "tag": "world"
+ },
+ {
+  "event": "French presidential odds leader on December 31?",
+  "question": "Marine Le Pen French presidential odds leader on December 31?",
+  "outcomes": {
+   "Yes": "0.8365",
+   "No": "0.1635"
+  },
+  "end": "2026-12-31T17:00:00Z",
+  "chg_1d": 0.077,
+  "chg_1w": 0.2145,
+  "vol_24h": 61346.407593,
+  "tag": "world"
+ },
+ {
+  "event": "French presidential odds leader on December 31?",
+  "question": "David Lisnard French presidential odds leader on December 31?",
+  "outcomes": {
+   "Yes": "0.158",
+   "No": "0.842"
+  },
+  "end": "2026-12-31T17:00:00Z",
+  "chg_1d": -0.0835,
+  "chg_1w": -0.2105,
+  "vol_24h": 24601.765297,
+  "tag": "world"
+ },
+ {
+  "event": "French presidential odds leader on December 31?",
+  "question": "Another candidate is the French presidential odds leader on December 31?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2026-12-31T17:00:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.001,
+  "vol_24h": 2005,
+  "tag": "world"
+ },
+ {
+  "event": "How many gifts will Santa deliver in 2026?",
+  "question": "Will Santa deliver fewer than 8,000,000,000 gifts for Christmas 2026?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2026-12-26T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0045,
+  "vol_24h": 2569.77,
+  "tag": "world"
+ },
+ {
+  "event": "How many gifts will Santa deliver in 2026?",
+  "question": "Will Santa deliver between 8,200,000,000 and 8,300,000,000 gifts for Christmas 2026?",
+  "outcomes": {
+   "Yes": "0.961",
+   "No": "0.039"
+  },
+  "end": "2026-12-26T04:59:00Z",
+  "chg_1d": -0.0015,
+  "chg_1w": 0.0235,
+  "vol_24h": 5835.629291,
+  "tag": "world"
+ },
+ {
+  "event": "How many gifts will Santa deliver in 2026?",
+  "question": "Will Santa deliver between 8,300,000,000 and 8,400,000,000 gifts for Christmas 2026?",
+  "outcomes": {
+   "Yes": "0.033",
+   "No": "0.967"
+  },
+  "end": "2026-12-26T04:59:00Z",
+  "chg_1d": -0.0005,
+  "chg_1w": -0.0115,
+  "vol_24h": 5949.095104,
+  "tag": "world"
+ },
+ {
+  "event": "How many gifts will Santa deliver in 2026?",
+  "question": "Will Santa deliver between 8,400,000,000 and 8,500,000,000 gifts for Christmas 2026?",
+  "outcomes": {
+   "Yes": "0.0025",
+   "No": "0.9975"
+  },
+  "end": "2026-12-26T04:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": -0.0025,
+  "vol_24h": 20313.96,
+  "tag": "world"
+ },
+ {
+  "event": "How many gifts will Santa deliver in 2026?",
+  "question": "Will Santa deliver 8,500,000,000 or more gifts for Christmas 2026?",
+  "outcomes": {
+   "Yes": "0.0025",
+   "No": "0.9975"
+  },
+  "end": "2026-12-26T04:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": -0.0035,
+  "vol_24h": 29967.45,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election First Round Winner",
+  "question": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.775",
+   "No": "0.225"
+  },
+  "end": "2027-04-18T23:59:00Z",
+  "chg_1d": -0.01,
+  "chg_1w": 0.03,
+  "vol_24h": 4766.74241,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election First Round Winner",
+  "question": "Will \u00c9douard Philippe win the most votes in the first round of the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2027-04-18T23:59:00Z",
+  "chg_1d": -0.0025,
+  "chg_1w": -0.004,
+  "vol_24h": 3799.87,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election First Round Winner",
+  "question": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.184",
+   "No": "0.816"
+  },
+  "end": "2027-04-18T23:59:00Z",
+  "chg_1d": 0.027,
+  "chg_1w": 0.0015,
+  "vol_24h": 8319.520246,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election First Round Winner",
+  "question": "Will Jean-Luc M\u00e9lenchon win the most votes in the first round of the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.032",
+   "No": "0.968"
+  },
+  "end": "2027-04-18T23:59:00Z",
+  "chg_1d": -0.013,
+  "chg_1w": -0.009,
+  "vol_24h": 4727.73848,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election First Round Winner",
+  "question": "Will Fran\u00e7ois Hollande win the most votes in the first round of the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-04-18T23:59:00Z",
+  "chg_1d": 0.002,
+  "chg_1w": -0.0095,
+  "vol_24h": 4130.3395,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election First Round Winner",
+  "question": "Will Rapha\u00ebl Glucksmann win the most votes in the first round of the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2027-04-18T23:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": 0.001,
+  "vol_24h": 3876.05,
+  "tag": "world"
+ },
+ {
+  "event": "French Presidential Election First Round Winner",
+  "question": "Will Jordan Bardella win the most votes in the first round of the 2027 French presidential election?",
+  "outcomes": {
+   "Yes": "0.0125",
+   "No": "0.9875"
+  },
+  "end": "2027-04-18T23:59:00Z",
+  "chg_1d": -0.0135,
+  "chg_1w": -0.019,
+  "vol_24h": 4225.445331,
+  "tag": "world"
+ },
+ {
+  "event": "China Annual Inflation 2026",
+  "question": "Will China's annual inflation in 2026 be between 0.1% and 0.5%?",
+  "outcomes": {
+   "Yes": "0.576",
+   "No": "0.424"
+  },
+  "end": "2027-01-10T00:00:00Z",
+  "chg_1d": 0.0315,
+  "chg_1w": 0.084,
+  "vol_24h": 2433.674066,
+  "tag": "world"
+ },
+ {
+  "event": "China Annual Inflation 2026",
+  "question": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
+  "outcomes": {
+   "Yes": "0.42",
+   "No": "0.58"
+  },
+  "end": "2027-01-10T00:00:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.05,
+  "vol_24h": 3696.409844,
+  "tag": "world"
+ },
+ {
+  "event": "Next Spanish Minister of Foreign Affairs?",
+  "question": "Will Ildefonso Castro be the next Spanish Minister of Foreign Affairs?",
+  "outcomes": {
+   "Yes": "0.71",
+   "No": "0.29"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": 0.155,
+  "chg_1w": 0.195,
+  "vol_24h": 8791.006453,
+  "tag": "world"
+ },
+ {
+  "event": "Brazil presidential election annulled?",
+  "question": "Brazil presidential election annulled by December 31?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0075,
+  "vol_24h": 5808.70281,
+  "tag": "world"
+ },
+ {
+  "event": "Lee Jae-myung arrested before 2027?",
+  "question": "Lee Jae-myung arrested before 2027?",
+  "outcomes": {
+   "Yes": "0.0065",
+   "No": "0.9935"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.007,
+  "vol_24h": 5165.315026,
+  "tag": "world"
+ },
+ {
+  "event": "Next Chancellor of Germany before 2030?",
+  "question": "Will Alice Weidel be the next Chancellor of Germany?",
+  "outcomes": {
+   "Yes": "0.175",
+   "No": "0.825"
+  },
+  "end": "2030-01-01T04:59:00Z",
+  "chg_1d": -0.065,
+  "chg_1w": null,
+  "vol_24h": 2425.327981,
+  "tag": "world"
+ },
+ {
+  "event": "Next Spanish Minister of Defence?",
+  "question": "Will Cuca Gamarra be the next Spanish Minister of Defence?",
+  "outcomes": {
+   "Yes": "0.125",
+   "No": "0.875"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": -0.255,
+  "chg_1w": -0.255,
+  "vol_24h": 3959.170715,
+  "tag": "world"
+ },
+ {
+  "event": "New pandemic in 2026?",
+  "question": "New pandemic in 2026?",
+  "outcomes": {
+   "Yes": "0.0105",
+   "No": "0.9895"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0055,
+  "chg_1w": null,
+  "vol_24h": 2943.975334,
+  "tag": "world"
+ },
+ {
+  "event": "Will the US officially declare war on Iran by...?",
+  "question": "Will the US officially declare war on Iran by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": -0.0045,
+  "vol_24h": 2692.185742,
+  "tag": "world"
+ },
+ {
+  "event": "Israel military action against Damascus by...?",
+  "question": "Israel military action on Damascus by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.019",
+   "No": "0.981"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0135,
+  "chg_1w": 0.0075,
+  "vol_24h": 2493.94912,
+  "tag": "world"
+ },
+ {
+  "event": "Ukraine election held by...?",
+  "question": "Ukraine election held by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.013",
+   "No": "0.987"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": 0.006,
+  "vol_24h": 2572.6,
+  "tag": "world"
+ },
+ {
+  "event": "Reserve Bank of Australia Decision in February?",
+  "question": "Will the Reserve Bank of Australia make no change to the cash rate target at the February meeting?",
+  "outcomes": {
+   "Yes": "0.815",
+   "No": "0.185"
+  },
+  "end": "2027-02-09T23:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.04,
+  "vol_24h": 2449.31338,
+  "tag": "world"
+ },
+ {
+  "event": "Israeli Knesset election annulled?",
+  "question": "Israeli Knesset election annulled?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.005,
+  "vol_24h": 2359.065983,
+  "tag": "world"
+ },
+ {
+  "event": "Will Reza Pahlavi enter Iran by...?",
+  "question": "Will Reza Pahlavi enter Iran by December 31?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.0005,
+  "chg_1w": -0.004,
+  "vol_24h": 2108.9,
+  "tag": "world"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0065",
+   "No": "0.9935"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.001,
+  "vol_24h": 2124.440572,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will J.D. Vance win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.3225",
+   "No": "0.6775"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.008,
+  "chg_1w": -0.019,
+  "vol_24h": 4956.968948,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.2495",
+   "No": "0.7505"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.014,
+  "chg_1w": 0.049,
+  "vol_24h": 14813.021213,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Glenn Youngkin win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0105",
+   "No": "0.9895"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.002,
+  "chg_1w": -0.005,
+  "vol_24h": 36228.071091,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Donald Trump Jr. win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0085",
+   "No": "0.9915"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.001,
+  "vol_24h": 2105.82,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.1175",
+   "No": "0.8825"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.007,
+  "chg_1w": -0.033,
+  "vol_24h": 37590.201147,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Brian Kemp win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0175",
+   "No": "0.9825"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.004,
+  "chg_1w": null,
+  "vol_24h": 20660.394227,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Josh Hawley win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.016",
+   "No": "0.984"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.0035,
+  "chg_1w": -0.002,
+  "vol_24h": 13431.087579,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Ted Cruz win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0215",
+   "No": "0.9785"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.005,
+  "vol_24h": 24391.654709,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Katie Britt win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0025",
+   "No": "0.9975"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 999047.062666,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Steve Bannon win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 41148.25,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Thomas Massie win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.044",
+   "No": "0.956"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.0225,
+  "chg_1w": 0.0195,
+  "vol_24h": 15644.206253,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will Tom Cotton win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0055",
+   "No": "0.9945"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": 0.002,
+  "vol_24h": 22046.85,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will John N. Kennedy win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0065",
+   "No": "0.9935"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.001,
+  "vol_24h": 46997.34,
+  "tag": "politics"
+ },
+ {
+  "event": "Republican Presidential Nominee 2028",
+  "question": "Will John McEntee win the 2028 Republican presidential nomination?",
+  "outcomes": {
+   "Yes": "0.039",
+   "No": "0.961"
+  },
+  "end": "2028-11-07T00:00:00Z",
+  "chg_1d": -0.0015,
+  "chg_1w": 0.0075,
+  "vol_24h": 61861.089272,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.13",
+   "No": "0.87"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.0015,
+  "chg_1w": 0.017,
+  "vol_24h": 5589.734418,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0085",
+   "No": "0.9915"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.0015,
+  "chg_1w": 0.0015,
+  "vol_24h": 6148.601112,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Kamala Harris win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0565",
+   "No": "0.9435"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.002,
+  "vol_24h": 165553.060428,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Andy Beshear win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0345",
+   "No": "0.9655"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.0005,
+  "chg_1w": -0.001,
+  "vol_24h": 6986.108948,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will J.B. Pritzker win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0385",
+   "No": "0.9615"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.0085,
+  "vol_24h": 8823.658285,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Raphael Warnock win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0505",
+   "No": "0.9495"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.0015,
+  "chg_1w": -0.009,
+  "vol_24h": 6920.111548,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Bernie Sanders win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.011",
+   "No": "0.989"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": 0.007,
+  "vol_24h": 4773.926682,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Dwayne 'The Rock' Johnson win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.001,
+  "vol_24h": 9500,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Chris Murphy win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 10075.943,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Jasmine Crockett win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 6159.054,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Abigail Spanberger win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 100000,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Hakeem Jeffries win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 51407.35,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Elissa Slotkin win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0145",
+   "No": "0.9855"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.004,
+  "chg_1w": 0.008,
+  "vol_24h": 81975.713333,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Chris Van Hollen win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0085",
+   "No": "0.9915"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0005,
+  "vol_24h": 42121.45154,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Abdul El-Sayed win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.025",
+   "No": "0.975"
+  },
+  "end": "2028-11-07T00:00:00Z",
+  "chg_1d": 0.007,
+  "chg_1w": 0.004,
+  "vol_24h": 130830.286984,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Shawn Fain win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2028-11-07T00:00:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 9200,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic Presidential Nominee 2028",
+  "question": "Will Rob Sand win the 2028 Democratic presidential nomination?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2028-11-07T00:00:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": null,
+  "vol_24h": 12354.42,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will JD Vance win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.085",
+   "No": "0.915"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.004,
+  "chg_1w": -0.0035,
+  "vol_24h": 11150.62434,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Gavin Newsom win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.083",
+   "No": "0.917"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.0005,
+  "chg_1w": 0.0045,
+  "vol_24h": 4446.085122,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Pete Buttigieg win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.049",
+   "No": "0.951"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.002,
+  "vol_24h": 6156.06,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Marco Rubio win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.1165",
+   "No": "0.8835"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.0055,
+  "chg_1w": 0.027,
+  "vol_24h": 50644.54455,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Wes Moore win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.012",
+   "No": "0.988"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.0015,
+  "vol_24h": 5857.220708,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Andy Beshear win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0225",
+   "No": "0.9775"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": 0.006,
+  "vol_24h": 9994.429366,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Kamala Harris win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0425",
+   "No": "0.9575"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.0085,
+  "chg_1w": -0.0025,
+  "vol_24h": 8602.919527,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will JB Pritzker win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.033",
+   "No": "0.967"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.0035,
+  "chg_1w": 0.0145,
+  "vol_24h": 3424.102956,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Ro Khanna win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.015",
+   "No": "0.985"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.0025,
+  "vol_24h": 5788.131944,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Thomas Massie win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0125",
+   "No": "0.9875"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.001,
+  "vol_24h": 22801.11,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Jon Ossoff win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.142",
+   "No": "0.858"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": -0.014,
+  "chg_1w": -0.0315,
+  "vol_24h": 13866.983324,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will James Talarico win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0095",
+   "No": "0.9905"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 8775.131332,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Elissa Slotkin win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0115",
+   "No": "0.9885"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.005,
+  "chg_1w": 0.007,
+  "vol_24h": 40697.05,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Mark Kelly win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0165",
+   "No": "0.9835"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.002,
+  "vol_24h": 5140.29,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Abdul El-Sayed win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0145",
+   "No": "0.9855"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": 0.003,
+  "chg_1w": 0.001,
+  "vol_24h": 4741.353335,
+  "tag": "politics"
+ },
+ {
+  "event": "Presidential Election Winner 2028",
+  "question": "Will Chris Van Hollen win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 91179.38875,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Aleksandar Vu\u010di\u0107 be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.0125",
+   "No": "0.9875"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": 0.003,
+  "chg_1w": 0.0015,
+  "vol_24h": 5353.883,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Dejan \u0160o\u0161ki\u0107 be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.6055",
+   "No": "0.3945"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": 0.167,
+  "chg_1w": 0.202,
+  "vol_24h": 33630.486975,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Branko Milutinovi\u0107 be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.003",
+   "No": "0.997"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": -0.003,
+  "vol_24h": 7041.83,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Vesna Spasojevi\u0107 Brki\u0107 be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.1095",
+   "No": "0.8905"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": -0.0925,
+  "chg_1w": 0.0025,
+  "vol_24h": 12045.666638,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Jovo Baki\u0107 be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.0015",
+   "No": "0.9985"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.001,
+  "vol_24h": 2158.9,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Milo\u0161 Pavlovi\u0107 (former dean of FDU) be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.11",
+   "No": "0.89"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": 0.0235,
+  "chg_1w": 0.0315,
+  "vol_24h": 16606.696367,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Jugoslav Ga\u0161i\u0107 be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.0925",
+   "No": "0.9075"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": -0.047,
+  "chg_1w": -0.146,
+  "vol_24h": 15380.771072,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Aleksandra \u0160timac be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.032",
+   "No": "0.968"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": 0.014,
+  "chg_1w": 0.0275,
+  "vol_24h": 7234.962333,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Sanja Fric be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.0295",
+   "No": "0.9705"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": -0.0325,
+  "chg_1w": -0.0235,
+  "vol_24h": 7584.725441,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Aleksandar Baucal be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.0055",
+   "No": "0.9945"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": 0.002,
+  "chg_1w": -0.011,
+  "vol_24h": 4780.854118,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Serbia?",
+  "question": "Will Vladimir Gurbaj be the next Prime Minister of Serbia?",
+  "outcomes": {
+   "Yes": "0.002",
+   "No": "0.998"
+  },
+  "end": "2028-07-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 41468.628334,
+  "tag": "politics"
+ },
+ {
+  "event": "Luigi Mangione federal prison sentence?",
+  "question": "Will Luigi Mangione be sentenced to less than 25 years in federal prison?",
+  "outcomes": {
+   "Yes": "0.028",
+   "No": "0.972"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.008,
+  "chg_1w": null,
+  "vol_24h": 12000.467848,
+  "tag": "politics"
+ },
+ {
+  "event": "Luigi Mangione federal prison sentence?",
+  "question": "Will Luigi Mangione be sentenced to between 25 and 40 years in federal prison?",
+  "outcomes": {
+   "Yes": "0.605",
+   "No": "0.395"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 32989.869797,
+  "tag": "politics"
+ },
+ {
+  "event": "Luigi Mangione federal prison sentence?",
+  "question": "Will Luigi Mangione be sentenced to between 40 and 55 years in federal prison?",
+  "outcomes": {
+   "Yes": "0.1075",
+   "No": "0.8925"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.0015,
+  "chg_1w": null,
+  "vol_24h": 6009.908857,
+  "tag": "politics"
+ },
+ {
+  "event": "Luigi Mangione federal prison sentence?",
+  "question": "Will Luigi Mangione be sentenced to between 55 and 70 years in federal prison?",
+  "outcomes": {
+   "Yes": "0.0175",
+   "No": "0.9825"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.026,
+  "chg_1w": null,
+  "vol_24h": 4344.403752,
+  "tag": "politics"
+ },
+ {
+  "event": "Luigi Mangione federal prison sentence?",
+  "question": "Will Luigi Mangione be sentenced to 70 or more years in federal prison?",
+  "outcomes": {
+   "Yes": "0.0165",
+   "No": "0.9835"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.0265,
+  "chg_1w": null,
+  "vol_24h": 8086.490785,
+  "tag": "politics"
+ },
+ {
+  "event": "Luigi Mangione federal prison sentence?",
+  "question": "Will Luigi Mangione be sentenced to life in federal prison?",
+  "outcomes": {
+   "Yes": "0.235",
+   "No": "0.765"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.02,
+  "chg_1w": null,
+  "vol_24h": 18380.065202,
+  "tag": "politics"
+ },
+ {
+  "event": "Howard Lutnick out as Secretary of Commerce by...?",
+  "question": "Howard Lutnick out as Secretary of Commerce by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.515",
+   "No": "0.485"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": -0.075,
+  "chg_1w": 0.015,
+  "vol_24h": 16002.217456,
+  "tag": "politics"
+ },
+ {
+  "event": "Howard Lutnick out as Secretary of Commerce by...?",
+  "question": "Howard Lutnick out as Secretary of Commerce by February 28, 2027?",
+  "outcomes": {
+   "Yes": "0.43",
+   "No": "0.57"
+  },
+  "end": "2027-03-01T04:59:00Z",
+  "chg_1d": -0.115,
+  "chg_1w": null,
+  "vol_24h": 8025.30958,
+  "tag": "politics"
+ },
+ {
+  "event": "Howard Lutnick out as Secretary of Commerce by...?",
+  "question": "Howard Lutnick out as Secretary of Commerce by January 31, 2027?",
+  "outcomes": {
+   "Yes": "0.26",
+   "No": "0.74"
+  },
+  "end": "2027-02-01T04:59:00Z",
+  "chg_1d": -0.145,
+  "chg_1w": null,
+  "vol_24h": 9703.471636,
+  "tag": "politics"
+ },
+ {
+  "event": "Howard Lutnick out as Secretary of Commerce by...?",
+  "question": "Howard Lutnick out as Secretary of Commerce by December 31?",
+  "outcomes": {
+   "Yes": "0.09",
+   "No": "0.91"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.06,
+  "chg_1w": -0.035,
+  "vol_24h": 43480.568692,
+  "tag": "politics"
+ },
+ {
+  "event": "Alice Huang federally charged by?",
+  "question": "Will Alice Huang be federally charged by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.165",
+   "No": "0.835"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.14,
+  "chg_1w": 0.025,
+  "vol_24h": 39856.820447,
+  "tag": "politics"
+ },
+ {
+  "event": "Alice Huang federally charged by?",
+  "question": "Will Alice Huang be federally charged by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.58",
+   "No": "0.42"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.365,
+  "vol_24h": 13522.278367,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will leave Trump Administration before 2027?",
+  "question": "Will Robert F. Kennedy Jr. leave the Trump administration before 2027?",
+  "outcomes": {
+   "Yes": "0.0185",
+   "No": "0.9815"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0055,
+  "chg_1w": -0.008,
+  "vol_24h": 3179.719999,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will leave Trump Administration before 2027?",
+  "question": "Will Marco Rubio leave the Trump administration before 2027?",
+  "outcomes": {
+   "Yes": "0.026",
+   "No": "0.974"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.0075,
+  "chg_1w": 0.0015,
+  "vol_24h": 4116.813318,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will leave Trump Administration before 2027?",
+  "question": "Will Scott Bessent leave the Trump administration before 2027?",
+  "outcomes": {
+   "Yes": "0.014",
+   "No": "0.986"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.001,
+  "chg_1w": -0.012,
+  "vol_24h": 3308.516999,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will leave Trump Administration before 2027?",
+  "question": "Will Howard Lutnick leave the Trump administration before 2027?",
+  "outcomes": {
+   "Yes": "0.07",
+   "No": "0.93"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.05,
+  "chg_1w": -0.06,
+  "vol_24h": 18368.23646,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will leave Trump Administration before 2027?",
+  "question": "Will David Sacks leave the Trump administration before 2027?",
+  "outcomes": {
+   "Yes": "0.0525",
+   "No": "0.9475"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.012,
+  "chg_1w": -0.0335,
+  "vol_24h": 17836.330784,
+  "tag": "politics"
+ },
+ {
+  "event": "Trump impeached and removed by...?",
+  "question": "Trump impeached and removed before 2028?",
+  "outcomes": {
+   "Yes": "0.217",
+   "No": "0.783"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.0365,
+  "chg_1w": 0.0185,
+  "vol_24h": 18497.875007,
+  "tag": "politics"
+ },
+ {
+  "event": "Trump impeached and removed by...?",
+  "question": "Trump impeached and removed by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.0835",
+   "No": "0.9165"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": 0.0535,
+  "chg_1w": 0.0575,
+  "vol_24h": 16053.760603,
+  "tag": "politics"
+ },
+ {
+  "event": "Trump impeached and removed by...?",
+  "question": "Trump impeached and removed by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.11",
+   "No": "0.89"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.025,
+  "chg_1w": 0.015,
+  "vol_24h": 4665.512261,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Spain?",
+  "question": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+  "outcomes": {
+   "Yes": "0.0035",
+   "No": "0.9965"
+  },
+  "end": "2026-11-30T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0005,
+  "vol_24h": 8565.406667,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Spain?",
+  "question": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+  "outcomes": {
+   "Yes": "0.958",
+   "No": "0.042"
+  },
+  "end": "2026-11-30T04:59:00Z",
+  "chg_1d": -0.0125,
+  "chg_1w": -0.0145,
+  "vol_24h": 18437.885984,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Prime Minister of Spain?",
+  "question": "Will Isabel D\u00edaz Ayuso be the next Prime Minister of Spain?",
+  "outcomes": {
+   "Yes": "0.0005",
+   "No": "0.9995"
+  },
+  "end": "2026-11-30T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 12810,
+  "tag": "politics"
+ },
+ {
+  "event": "Will the US confirm that aliens exist by...?",
+  "question": "Will the US confirm that aliens exist before 2027?",
+  "outcomes": {
+   "Yes": "0.0025",
+   "No": "0.9975"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.006,
+  "vol_24h": 37218.089337,
+  "tag": "politics"
+ },
+ {
+  "event": "Argentina Presidential Election Winner",
+  "question": "Will Javier Milei win the 2027 Argentina presidential election?",
+  "outcomes": {
+   "Yes": "0.535",
+   "No": "0.465"
+  },
+  "end": "2027-10-25T03:59:00Z",
+  "chg_1d": 0.03,
+  "chg_1w": 0.05,
+  "vol_24h": 8478.620706,
+  "tag": "politics"
+ },
+ {
+  "event": "Argentina Presidential Election Winner",
+  "question": "Will Juan Grabois win the 2027 Argentina presidential election?",
+  "outcomes": {
+   "Yes": "0.002",
+   "No": "0.998"
+  },
+  "end": "2027-10-25T03:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 4123.249,
+  "tag": "politics"
+ },
+ {
+  "event": "Argentina Presidential Election Winner",
+  "question": "Will Axel Kicillof win the 2027 Argentina presidential election?",
+  "outcomes": {
+   "Yes": "0.235",
+   "No": "0.765"
+  },
+  "end": "2027-10-25T03:59:00Z",
+  "chg_1d": 0.005,
+  "chg_1w": -0.01,
+  "vol_24h": 2129.71568,
+  "tag": "politics"
+ },
+ {
+  "event": "Will Trump acquire Greenland before 2027?",
+  "question": "Will Trump acquire Greenland before 2027?",
+  "outcomes": {
+   "Yes": "0.0025",
+   "No": "0.9975"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.002,
+  "chg_1w": -0.004,
+  "vol_24h": 23994.368483,
+  "tag": "politics"
+ },
+ {
+  "event": "Clarity Act (H.R.3633) signed into law in 2026?",
+  "question": "Clarity Act (H.R.3633) signed into law in 2026?",
+  "outcomes": {
+   "Yes": "0.0045",
+   "No": "0.9955"
+  },
+  "end": "2027-01-01T05:00:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0005,
+  "vol_24h": 20270.649,
+  "tag": "politics"
+ },
+ {
+  "event": "Will Trump be impeached by...?",
+  "question": "Will Trump be impeached by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.545",
+   "No": "0.455"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.07,
+  "chg_1w": -0.04,
+  "vol_24h": 10639.655137,
+  "tag": "politics"
+ },
+ {
+  "event": "Will Trump be impeached by...?",
+  "question": "Will Trump be impeached by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.305",
+   "No": "0.695"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": 0.06,
+  "chg_1w": -0.05,
+  "vol_24h": 2990.813291,
+  "tag": "politics"
+ },
+ {
+  "event": "Will Trump be impeached by...?",
+  "question": "Will Trump be impeached by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.175",
+   "No": "0.825"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": 0.055,
+  "chg_1w": null,
+  "vol_24h": 4271.897301,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will Trump pardon before 2027?",
+  "question": "Will Trump pardon Sam Bankman-Fried before 2027?",
+  "outcomes": {
+   "Yes": "0.0055",
+   "No": "0.9945"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.003,
+  "vol_24h": 2086.41,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will Trump pardon before 2027?",
+  "question": "Will Trump pardon Elizabeth Holmes before 2027?",
+  "outcomes": {
+   "Yes": "0.008",
+   "No": "0.992"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.001,
+  "chg_1w": -0.006,
+  "vol_24h": 2002.978889,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will Trump pardon before 2027?",
+  "question": "Will Trump pardon Ghislaine Maxwell before 2027?",
+  "outcomes": {
+   "Yes": "0.0215",
+   "No": "0.9785"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.017,
+  "chg_1w": 0.014,
+  "vol_24h": 3180.193518,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will Trump pardon before 2027?",
+  "question": "Will Trump pardon Jensen Huang before 2027?",
+  "outcomes": {
+   "Yes": "0.0345",
+   "No": "0.9655"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.007,
+  "vol_24h": 6376.368109,
+  "tag": "politics"
+ },
+ {
+  "event": "How low will 10-year Treasury yield get before 2027?",
+  "question": "Will the 10-year Treasury yield dip below 4.6% before 2027?",
+  "outcomes": {
+   "Yes": "0.026",
+   "No": "0.974"
+  },
+  "end": "2026-12-31T00:00:00Z",
+  "chg_1d": -0.0165,
+  "chg_1w": 0.009,
+  "vol_24h": 4814.51,
+  "tag": "politics"
+ },
+ {
+  "event": "How low will 10-year Treasury yield get before 2027?",
+  "question": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
+  "outcomes": {
+   "Yes": "0.085",
+   "No": "0.915"
+  },
+  "end": "2026-12-31T00:00:00Z",
+  "chg_1d": -0.08,
+  "chg_1w": -0.04,
+  "vol_24h": 7504.78215,
+  "tag": "politics"
+ },
+ {
+  "event": "How low will 10-year Treasury yield get before 2027?",
+  "question": "Will the 10-year Treasury yield dip below 4.8% before 2027?",
+  "outcomes": {
+   "Yes": "0.17",
+   "No": "0.83"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.225,
+  "chg_1w": -0.125,
+  "vol_24h": 2479.600316,
+  "tag": "politics"
+ },
+ {
+  "event": "US takes a stake in NVIDIA by...?",
+  "question": "Will the US federal government take a stake in NVIDIA by March 31, 2027?",
+  "outcomes": {
+   "Yes": "0.155",
+   "No": "0.845"
+  },
+  "end": "2027-04-01T03:59:00Z",
+  "chg_1d": -0.06,
+  "chg_1w": -0.135,
+  "vol_24h": 11660.606898,
+  "tag": "politics"
+ },
+ {
+  "event": "US takes a stake in NVIDIA by...?",
+  "question": "Will the US federal government take a stake in NVIDIA by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.205",
+   "No": "0.795"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.115,
+  "chg_1w": -0.07,
+  "vol_24h": 2880.519964,
+  "tag": "politics"
+ },
+ {
+  "event": "Which companies will the US take a stake in?",
+  "question": "Will the US federal government take a stake in NVIDIA Corporation?",
+  "outcomes": {
+   "Yes": "0.0845",
+   "No": "0.9155"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.0195,
+  "vol_24h": 13238.464951,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic 2028 presidential odds on December 18?",
+  "question": "Democratic 2028 presidential odds 66-68% on December 18?",
+  "outcomes": {
+   "Yes": "0.785",
+   "No": "0.215"
+  },
+  "end": "2026-12-18T17:00:00Z",
+  "chg_1d": 0.02,
+  "chg_1w": null,
+  "vol_24h": 4205.736608,
+  "tag": "politics"
+ },
+ {
+  "event": "Democratic 2028 presidential odds on December 18?",
+  "question": "Democratic 2028 presidential odds 68-70% on December 18?",
+  "outcomes": {
+   "Yes": "0.205",
+   "No": "0.795"
+  },
+  "end": "2026-12-18T17:00:00Z",
+  "chg_1d": 0.02,
+  "chg_1w": null,
+  "vol_24h": 4944.046191,
+  "tag": "politics"
+ },
+ {
+  "event": "Canadian unwrought aluminum duty rate on December 31, 2027?",
+  "question": "Will the US Section 232 tariff rate on Canadian primary aluminum be >40-50% on December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.505",
+   "No": "0.495"
+  },
+  "end": "2027-12-31T05:01:00Z",
+  "chg_1d": -0.03,
+  "chg_1w": -0.01,
+  "vol_24h": 10127.401725,
+  "tag": "politics"
+ },
+ {
+  "event": "Who will announce Presidential run before 2028?",
+  "question": "Will Ron DeSantis announce a presidential run before 2028?",
+  "outcomes": {
+   "Yes": "0.9",
+   "No": "0.1"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": 0.06,
+  "chg_1w": 0.065,
+  "vol_24h": 3188.559996,
+  "tag": "politics"
+ },
+ {
+  "event": "Government shutdown by...?",
+  "question": "Government shutdown by December 31?",
+  "outcomes": {
+   "Yes": "0.003",
+   "No": "0.997"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.087,
+  "vol_24h": 9506.6825,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Senate Majority Leader?",
+  "question": "Will Chuck Schumer be the next Senate Majority Leader?",
+  "outcomes": {
+   "Yes": "0.9925",
+   "No": "0.0075"
+  },
+  "end": "2026-11-04T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": 0.0035,
+  "vol_24h": 3578.304758,
+  "tag": "politics"
+ },
+ {
+  "event": "Next Senate Majority Leader?",
+  "question": "Will Chris Van Hollen be the next Senate Majority Leader?",
+  "outcomes": {
+   "Yes": "0.003",
+   "No": "0.997"
+  },
+  "end": "2026-11-04T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.0015,
+  "vol_24h": 6197.6595,
+  "tag": "politics"
+ },
+ {
+  "event": "Trump declassifies new UFO files by...?",
+  "question": "Trump declassifies new UFO files by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.2075",
+   "No": "0.7925"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.1185,
+  "chg_1w": null,
+  "vol_24h": 4274.518542,
+  "tag": "politics"
+ },
+ {
+  "event": "Jensen Huang arrested by...?",
+  "question": "Will Jensen Huang be arrested by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.175",
+   "No": "0.825"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.145,
+  "chg_1w": null,
+  "vol_24h": 2520.474844,
+  "tag": "politics"
+ },
+ {
+  "event": "Jensen Huang arrested by...?",
+  "question": "Will Jensen Huang be arrested by June 30, 2027?",
+  "outcomes": {
+   "Yes": "0.095",
+   "No": "0.905"
+  },
+  "end": "2027-07-01T03:59:00Z",
+  "chg_1d": -0.07,
+  "chg_1w": null,
+  "vol_24h": 4344.318491,
+  "tag": "politics"
+ },
+ {
+  "event": "Which bills will become law in 2026?",
+  "question": "Will Export-control chip security become law this year?",
+  "outcomes": {
+   "Yes": "0.18",
+   "No": "0.82"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": 0.09,
+  "chg_1w": -0.155,
+  "vol_24h": 4107.641006,
+  "tag": "politics"
+ },
+ {
+  "event": "Which of these people will be impeached first by the end of 2027?",
+  "question": "Will Pete Hegseth be the first of these people impeached by December 31, 2027?",
+  "outcomes": {
+   "Yes": "0.42",
+   "No": "0.58"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": -0.055,
+  "chg_1w": -0.015,
+  "vol_24h": 4931.202267,
+  "tag": "politics"
+ },
+ {
+  "event": "Fed Funds Rate Hit In 2027?",
+  "question": "Will the Fed's upper bound reach 5.5% or higher in 2027?",
+  "outcomes": {
+   "Yes": "0.095",
+   "No": "0.905"
+  },
+  "end": "2028-01-01T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 2707,
+  "tag": "politics"
+ },
+ {
+  "event": "Which party wins 2028 US Presidential Election?",
+  "question": "Will the Democrats win the 2028 US Presidential Election?",
+  "outcomes": {
+   "Yes": "0.665",
+   "No": "0.335"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": null,
+  "vol_24h": 5994.507917,
+  "tag": "politics"
+ },
+ {
+  "event": "Jon Ossoff 2028 election exact outcome?",
+  "question": "Will Jon Ossoff win the 2028 presidential election?",
+  "outcomes": {
+   "Yes": "0.145",
+   "No": "0.855"
+  },
+  "end": "2028-11-08T04:59:00Z",
+  "chg_1d": null,
+  "chg_1w": -0.01,
+  "vol_24h": 3739.309646,
+  "tag": "politics"
+ },
+ {
+  "event": "U.S. agrees to give Ukraine security guarantee by December 31? ",
+  "question": "U.S. agrees to give Ukraine security guarantee by December 31, 2026?",
+  "outcomes": {
+   "Yes": "0.026",
+   "No": "0.974"
+  },
+  "end": "2027-01-01T04:59:00Z",
+  "chg_1d": -0.003,
+  "chg_1w": 0.002,
+  "vol_24h": 2400,
+  "tag": "ukraine"
+ }
+]

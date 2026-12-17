@@ -1,4 +1,6 @@
 {
-  "last_run_utc": "2026-12-17T18:19:29+00:00",
-  "state": "waiting for 22:00 UTC issue slot"
+  "last_run_utc": "2026-12-17T23:05:31+00:00",
+  "state": "issued",
+  "issue_day": "2026-12-17",
+  "n": 0
 }
