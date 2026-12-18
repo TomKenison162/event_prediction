@@ -1,0 +1,32 @@
+{
+ "middle_east": {
+  "total_airborne": 244,
+  "us_military": 0,
+  "us_military_callsigns": []
+ },
+ "eastern_europe": {
+  "total_airborne": 70,
+  "us_military": 0,
+  "us_military_callsigns": []
+ },
+ "taiwan_strait": {
+  "total_airborne": 135,
+  "us_military": 0,
+  "us_military_callsigns": []
+ },
+ "korea": {
+  "total_airborne": 90,
+  "us_military": 0,
+  "us_military_callsigns": []
+ },
+ "caribbean_venezuela": {
+  "total_airborne": 62,
+  "us_military": 0,
+  "us_military_callsigns": []
+ },
+ "red_sea_horn": {
+  "total_airborne": 0,
+  "us_military": 0,
+  "us_military_callsigns": []
+ }
+}
