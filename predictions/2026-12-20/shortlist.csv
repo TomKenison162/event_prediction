@@ -1,0 +1,4 @@
+cid,source,country,country_name,type,target,h,p,exp_score,base_rate_365d,question,event_phrase,market_site
+1,polymarket,US,United States,market,2026-12-24,5,0.8538867740826195,5.375004396112065,,Will OpenAI stick to its commitment to the same red lines as Anthropic for the US military using its AI by EOY 2026?,Will OpenAI stick to its commitment to the same red lines as Anthropic for the US military using its AI by EOY 2026?,manifold
+2,polymarket,UP,Ukraine,armed_clash,2026-12-24,5,0.8281421065330505,5.189042064256223,,"Will Ukraine re-enter Terny by December 31, 2026?",Ukraine recaptures territory in Terny (ISW) by 2026-12-31,polymarket
+3,polymarket,RS,Russia,market,2026-12-24,5,0.65,3.9722131406227614,,Will Ukraine capture more territory than it loses to Russia in December 2026?,Will Ukraine capture more territory than it loses to Russia in December 2026?,manifold

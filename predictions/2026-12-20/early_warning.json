@@ -1,0 +1,130 @@
+{
+ "state_dept_changes": [],
+ "military_air": {
+  "middle_east": {
+   "total_airborne": 219,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "eastern_europe": {
+   "total_airborne": 78,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "taiwan_strait": {
+   "total_airborne": 140,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "korea": {
+   "total_airborne": 104,
+   "us_military": 2,
+   "us_military_callsigns": [
+    "CARD38",
+    "MAGIC29"
+   ]
+  },
+  "caribbean_venezuela": {
+   "total_airborne": 40,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "red_sea_horn": {
+   "total_airborne": 0,
+   "us_military": 0,
+   "us_military_callsigns": []
+  }
+ },
+ "military_air_7d_mean": {
+  "middle_east": 0.4,
+  "eastern_europe": 0.0,
+  "taiwan_strait": 0.0,
+  "korea": 0.4,
+  "caribbean_venezuela": 0.0,
+  "red_sea_horn": 0.0
+ },
+ "fcdo_recent": [
+  {
+   "country": "chad",
+   "ts": "2026-12-14 16:38:42+00:00",
+   "note": "FCDO now advises against all travel to within 80km of Chad\u2019s northern border with Libya. FCDO now advises against all but essential travel to Borkou, Ennedi Ouest and Ennedi Est Provinces (\u2018Warnings and insurance\u2019 page).",
+   "flags": [
+    "travel_upgrade"
+   ]
+  },
+  {
+   "country": "saudi-arabia",
+   "ts": "2026-12-15 12:36:19+00:00",
+   "note": "Updated information about regional tensions (\u2018Warnings and insurance\u2019 page)",
+   "flags": [
+    "tensions"
+   ]
+  },
+  {
+   "country": "ecuador",
+   "ts": "2026-12-15 13:29:16+00:00",
+   "note": "Updated information following the Ecuadorean government's declaration of a 90-day nationwide state of emergency due to the effects of El Ni\u00f1o, particularly in coastal provinces ('Warnings and insurance' and 'Safety and s",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "lebanon",
+   "ts": "2026-12-15 15:54:55+00:00",
+   "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra\u2019a, Zekak al Blat, Jnah, Bir Hassan and area",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "ecuador",
+   "ts": "2026-12-16 16:47:27+00:00",
+   "note": "Updated information about the state of emergency ('Warnings and insurance' page).",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "guatemala",
+   "ts": "2026-12-18 16:22:27+00:00",
+   "note": "Updated information about the state of emergency ('Warnings and insurance' page).",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "colombia",
+   "ts": "2026-12-18 16:59:31+00:00",
+   "note": "FCDO now advises against all travel to the Catatumbo region of Norte de Santander Department and against all but essential travel to the southern part of Cesar Department, from Augustin Codazzi to El Paso and La Jagua de",
+   "flags": [
+    "travel_upgrade"
+   ]
+  }
+ ],
+ "threat_spikes": [
+  {
+   "country": "Philippines",
+   "kind": "mobilise",
+   "articles_per_day_3d": 427,
+   "x_baseline": 32.3
+  },
+  {
+   "country": "Israel",
+   "kind": "threat_attack",
+   "articles_per_day_3d": 137,
+   "x_baseline": 6.8
+  },
+  {
+   "country": "Cuba",
+   "kind": "threat_attack",
+   "articles_per_day_3d": 65,
+   "x_baseline": 4.2
+  },
+  {
+   "country": "Cuba",
+   "kind": "threat_force",
+   "articles_per_day_3d": 118,
+   "x_baseline": 3.1
+  }
+ ]
+}
