@@ -1,0 +1,20 @@
+{
+  "issue_day": "2026-12-21",
+  "issued_at_utc": "2026-12-21T22:51:24+00:00",
+  "data_cutoff": "2026-12-20",
+  "predictions": [
+    {
+      "candidate_id": 1,
+      "countries": [
+        "United States"
+      ],
+      "event": "OpenAI stick to its commitment to the same red lines as Anthropic for the US military using its AI by EOY 2026",
+      "predicted_date": "2026-12-24",
+      "type": "market",
+      "model_p": 0.8539,
+      "expected_score": 5.5,
+      "rationale": "template (LLM unavailable)",
+      "issued_at_utc": "2026-12-21T22:51:24+00:00"
+    }
+  ]
+}

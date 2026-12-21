@@ -1,0 +1,152 @@
+{
+ "state_dept_changes": [
+  {
+   "country": "United Arab Emirates",
+   "level": 3,
+   "updated": "Mon, 21 Dec 2026",
+   "title": "United Arab Emirates - Level 3: Reconsider Travel"
+  }
+ ],
+ "military_air": {
+  "middle_east": {
+   "total_airborne": 157,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "eastern_europe": {
+   "total_airborne": 97,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "taiwan_strait": {
+   "total_airborne": 61,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "korea": {
+   "total_airborne": 82,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "caribbean_venezuela": {
+   "total_airborne": 67,
+   "us_military": 0,
+   "us_military_callsigns": []
+  },
+  "red_sea_horn": {
+   "total_airborne": 0,
+   "us_military": 0,
+   "us_military_callsigns": []
+  }
+ },
+ "military_air_7d_mean": {
+  "middle_east": 0.3333333333333333,
+  "eastern_europe": 0.0,
+  "taiwan_strait": 0.0,
+  "korea": 0.6666666666666666,
+  "caribbean_venezuela": 0.0,
+  "red_sea_horn": 0.0
+ },
+ "fcdo_recent": [
+  {
+   "country": "saudi-arabia",
+   "ts": "2026-12-15 12:36:19+00:00",
+   "note": "Updated information about regional tensions (\u2018Warnings and insurance\u2019 page)",
+   "flags": [
+    "tensions"
+   ]
+  },
+  {
+   "country": "ecuador",
+   "ts": "2026-12-15 13:29:16+00:00",
+   "note": "Updated information following the Ecuadorean government's declaration of a 90-day nationwide state of emergency due to the effects of El Ni\u00f1o, particularly in coastal provinces ('Warnings and insurance' and 'Safety and s",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "lebanon",
+   "ts": "2026-12-15 15:54:55+00:00",
+   "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh, Bachoura, Mazra\u2019a, Zekak al Blat, Jnah, Bir Hassan and area",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "ecuador",
+   "ts": "2026-12-16 16:47:27+00:00",
+   "note": "Updated information about the state of emergency ('Warnings and insurance' page).",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "guatemala",
+   "ts": "2026-12-18 16:22:27+00:00",
+   "note": "Updated information about the state of emergency ('Warnings and insurance' page).",
+   "flags": [
+    "unrest"
+   ]
+  },
+  {
+   "country": "colombia",
+   "ts": "2026-12-18 16:59:31+00:00",
+   "note": "FCDO now advises against all travel to the Catatumbo region of Norte de Santander Department and against all but essential travel to the southern part of Cesar Department, from Augustin Codazzi to El Paso and La Jagua de",
+   "flags": [
+    "travel_upgrade"
+   ]
+  },
+  {
+   "country": "georgia",
+   "ts": "2026-12-21 10:46:01+00:00",
+   "note": "Updated information about transitional arrangements regarding the law banning surrogacy for foreign couples (\u2018Safety and security\u2019 page)",
+   "flags": [
+    "unrest"
+   ]
+  }
+ ],
+ "threat_spikes": [
+  {
+   "country": "Philippines",
+   "kind": "mobilise",
+   "articles_per_day_3d": 301,
+   "x_baseline": 10.4
+  },
+  {
+   "country": "Israel",
+   "kind": "threat_attack",
+   "articles_per_day_3d": 144,
+   "x_baseline": 7.2
+  },
+  {
+   "country": "Lebanon",
+   "kind": "mobilise",
+   "articles_per_day_3d": 148,
+   "x_baseline": 6.4
+  },
+  {
+   "country": "Cuba",
+   "kind": "threat_attack",
+   "articles_per_day_3d": 65,
+   "x_baseline": 4.4
+  },
+  {
+   "country": "Cuba",
+   "kind": "threat_force",
+   "articles_per_day_3d": 127,
+   "x_baseline": 3.2
+  },
+  {
+   "country": "France",
+   "kind": "mobilise",
+   "articles_per_day_3d": 50,
+   "x_baseline": 3.0
+  },
+  {
+   "country": "Philippines",
+   "kind": "threat_force",
+   "articles_per_day_3d": 112,
+   "x_baseline": 3.0
+  }
+ ]
+}
